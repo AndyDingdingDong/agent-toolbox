@@ -2,17 +2,18 @@
 
 仓库地址：https://github.com/AndyDingdingDong/agent-toolbox
 
-`agent-toolbox` 是一套中文技能工具箱。它按开发生命周期选择技能，在对应步骤读取开发原则，需求不清时先访谈，模型输出遵循 humanizer 全局规则。
+`agent-toolbox` 是一套中文技能工具箱。它按开发生命周期选择技能，在对应步骤读取开发原则，需求不清时先访谈，模型输出遵循 humanizer 全局规则。完成需求、修完 bug、改完代码之后，够格的教训会留下，下次还能读到。
 
 技能名用英文，正文和标题用中文。`/` 菜单里显示的是英文技能名。软件工程里已经通用的术语，例如 lint、CI、PR、diff、API、ADR，在技能正文里直接写出或在括号中注明。
 
 ## 它怎么工作
 
 1. 非琐碎任务先读 [`using-agent-toolbox`](skills/using-agent-toolbox/SKILL.md)，按决策树选当前阶段的技能。
-2. 需求不清时走 [`clarify-then-build`](skills/clarify-then-build/SKILL.md)：分轮提问、记下术语和设计、复述并等确认。
+2. 需求不清时走 [`clarify-then-build`](skills/clarify-then-build/SKILL.md)：分轮提问、记下术语和设计、先在回复正文复述，再等确认。
 3. 任务技能按生命周期推进：想法、规格、计划、实现、测试、调试、审查、上线。
 4. [`using-agent-toolbox`](skills/using-agent-toolbox/SKILL.md) 列出 24 条原则各自的使用范围。某一步碰到其中一条时，再读对应的 `principle-*` 技能。
-5. 写回复和改代码时，遵守工具箱提供的 humanizer 全局规则。整理已有稿件时，再点名 [`humanizer`](skills/humanizer/SKILL.md)。
+5. 完成需求、修完 bug、改完代码并验证后，评估 [`compound`](skills/compound/SKILL.md)。会话里出现反复摩擦、绕路或纠正时，评估 [`retro`](skills/retro/SKILL.md)。
+6. 写回复和改代码时，遵守工具箱提供的 humanizer 全局规则。整理已有稿件时，再点名 [`humanizer`](skills/humanizer/SKILL.md)。
 
 不知道从哪开始时，点名 [`agent-toolbox-help`](skills/agent-toolbox-help/SKILL.md)。
 
@@ -40,6 +41,7 @@
 | 验证 | `test-driven-development`、`browser-testing-with-devtools`、`debugging-and-error-recovery`、`hillclimb` |
 | 审查 | `code-review-and-quality`、`code-simplification`、`security-and-hardening`、`performance-optimization`、`accessibility-engineering` |
 | 交付 | `git-workflow-and-versioning`、`ci-cd-and-automation`、`babysit`、`deprecation-and-migration`、`documentation-and-adrs`、`observability-and-instrumentation`、`shipping-and-launch` |
+| 闭环 | `compound`、`retro` |
 | 文风 | `humanizer` |
 | 原则 | 24 个 `principle-*` 技能 |
 

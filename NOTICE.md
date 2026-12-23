@@ -8,5 +8,6 @@
 - [cursor/plugins 中的 pstack](https://github.com/cursor/plugins/tree/main/pstack)，作者 Lauren Tan，MIT。参考把开发原则拆成可触发条目，以及原型、跨函数定形状、指标爬坡、把 PR 推到可合并这些缺口做法。
 - [AndyDingdingDong/clarify-then-build](https://github.com/AndyDingdingDong/clarify-then-build)。访谈、记术语和设计、复述确认，沿用本仓库作者自己的技能。
 - [AndyDingdingDong/humanizer](https://github.com/AndyDingdingDong/humanizer)。去 AI 味的全局规则和点名改稿，沿用本仓库作者自己的技能。humanizer 自身的参考来源见 `skills/humanizer/NOTICE.md`。
+- [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin)，作者 Kieran Klaassen、Trevin Chow，MIT。参考把已验证工作的教训写进最便宜落点，以及回顾会话、改掉环境摩擦的做法。没有收录它的原文。
 
 本仓库使用 MIT 许可证。上面这些来源项目各自保留其原有版权和许可证。
