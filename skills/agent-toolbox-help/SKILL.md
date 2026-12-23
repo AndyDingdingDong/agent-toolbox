@@ -30,7 +30,7 @@ disable-model-invocation: true
 /agent-toolbox-help 做新功能时先走哪几个技能？
 ```
 
-`/` 菜单里用完整技能名。本工具箱不提供 `/spec`、`/plan` 这类短入口。
+`/` 菜单里用完整技能名。本工具箱不提供 `/spec`、`/plan` 这类短入口。技能正文保留 lint、CI、PR、diff、API、ADR 这类通用术语。
 
 ## 按问题指路
 
