@@ -1,0 +1,4 @@
+interface:
+  display_name: "humanizer"
+  short_description: "整理英文、简体中文和代码里的 AI 腔"
+  default_prompt: "用 $humanizer 整理下面的内容，保留原意，只给终稿。"
