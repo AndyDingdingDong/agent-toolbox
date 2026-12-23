@@ -47,6 +47,8 @@
 
 原则技能默认不自动上场。使用范围写在总入口里。当前步骤碰到某条范围后，再读对应全文。
 
+`GLOSSARY.md`、`SPEC.md`、`docs/adr/`、`docs/solutions/`、`tasks/` 这类本地记忆文件不入库，由 `.gitignore` 排除。
+
 ## 许可
 
 本仓库使用 [MIT License](./LICENSE)。参考来源见 [NOTICE.md](./NOTICE.md)。

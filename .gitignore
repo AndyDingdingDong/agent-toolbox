@@ -3,3 +3,12 @@ Thumbs.db
 *.pyc
 __pycache__/
 .context/
+
+# 本地记忆文件，不入库
+GLOSSARY.md
+GLOSSARY-MAP.md
+SPEC.md
+spec/
+docs/adr/
+docs/solutions/
+tasks/

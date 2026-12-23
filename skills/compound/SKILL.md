@@ -45,6 +45,8 @@ description: 一次已验证的工作纠正了错误认识之后，把下次还�
 3. **ADR、`GLOSSARY.md` 或指令文件。** 架构决定走 `documentation-and-adrs`。项目用词走 `GLOSSARY.md`。每个会话都要看见的短规则，才写进指令文件。
 4. **learning。** 只有前面几种落点带不走的推理，例如测到的事实、被否决的方案，才写成 `docs/solutions/` 下的一份文档。
 
+`GLOSSARY.md`、`docs/adr/` 和 `docs/solutions/` 是本地记忆，不入库。写入前确认这些路径已在该仓库的 `.gitignore` 里；没有就补上。不要提交，也不要推送。测试、lint、`CONSTRAINTS.md` 和指令文件仍按该仓库原来的入库约定处理。
+
 `compound` 不改产品代码。一次运行最多写一处检查或一条门槛，外加最多一份 learning。learning 写清背景、根因、试过但没用的办法、解法和如何防止再犯。项目已有 `docs_root` 或自己的文档目录时，沿用现有约定。
 
 同一条教训已经有 learning，后来又发生了，说明要去查的文档没挡住重复。把它升到更强的落点：检查或 `CONSTRAINTS.md`。更强的落点写好之后，原来的 learning 删短或删掉。

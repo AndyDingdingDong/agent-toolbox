@@ -118,4 +118,6 @@ description: 按开发生命周期选择工具箱里的技能，并在对应步�
 
 下次做规格或计划时，先读已有落点和 `docs/solutions/`。
 
+`GLOSSARY.md`、`GLOSSARY-MAP.md`、`SPEC.md`、`spec/`、`docs/adr/`、`docs/solutions/` 和 `tasks/` 是本地记忆，不入库。写入这些路径前，确认它们已在该仓库的 `.gitignore` 里。
+
 模型输出始终遵守 humanizer 全局规则。用户点名整理已有稿件时，再运行 `humanizer`。

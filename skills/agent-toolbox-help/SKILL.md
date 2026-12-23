@@ -42,5 +42,6 @@ disable-model-invocation: true
 - 问某条原则何时用：先读 `using-agent-toolbox` 里这条原则的使用范围，需要细则时再打开对应 `principle-*`。
 - 问 humanizer：日常输出靠全局规则；整理已有稿件时点名 `humanizer`。
 - 问怎样留下教训或回顾会话：讲 `compound` 和 `retro` 的触发条件、落点和边界。
+- 问词汇表、规格、ADR、learning 或任务清单写在哪：说明这些是本地记忆文件，不入库；写入前确认路径已在 `.gitignore` 里。
 
 回答时给出技能名和它负责的那一段。需要原文时，读该技能的 `SKILL.md` 再引用。
