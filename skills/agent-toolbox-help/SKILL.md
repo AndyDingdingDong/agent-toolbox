@@ -12,7 +12,7 @@ disable-model-invocation: true
 
 1. 总入口是 `using-agent-toolbox`。非琐碎任务先按生命周期决策树选技能。
 2. 需求不清时走 `clarify-then-build`。它会分轮提问、记下术语和设计、复述并等确认。
-3. 原则技能默认不自动上场。某一步碰到触发条件时，再读对应的 `principle-*`。
+3. 原则技能默认不自动上场。`using-agent-toolbox` 列出了 24 条原则各自的使用范围。某一步碰到其中一条时，再读对应的 `principle-*` 全文。
 
 ## 常用点名
 
@@ -36,7 +36,7 @@ disable-model-invocation: true
 
 - 不知道工具箱怎么用：讲入口、决策树和安装位置。
 - 不知道当前任务该用哪个技能：读 `using-agent-toolbox` 的决策树，指出一个当前技能，并说明下一步。
-- 问某条原则何时用：打开对应 `principle-*`，用它自己的触发条件回答。
+- 问某条原则何时用：先读 `using-agent-toolbox` 里这条原则的使用范围，需要细则时再打开对应 `principle-*`。
 - 问 humanizer：日常输出靠全局规则；整理已有稿件时点名 `humanizer`。
 
 回答时给出技能名和它负责的那一段。需要原文时，读该技能的 `SKILL.md` 再引用。

@@ -11,7 +11,7 @@
 1. 非琐碎任务先读 [`using-agent-toolbox`](skills/using-agent-toolbox/SKILL.md)，按决策树选当前阶段的技能。
 2. 需求不清时走 [`clarify-then-build`](skills/clarify-then-build/SKILL.md)：分轮提问、记下术语和设计、复述并等确认。
 3. 任务技能按生命周期推进：想法、规格、计划、实现、测试、调试、审查、上线。
-4. 某一步碰到原则的触发条件时，再读对应的 `principle-*` 技能。
+4. [`using-agent-toolbox`](skills/using-agent-toolbox/SKILL.md) 列出 24 条原则各自的使用范围。某一步碰到其中一条时，再读对应的 `principle-*` 技能。
 5. 写回复和改代码时，遵守工具箱提供的 humanizer 全局规则。整理已有稿件时，再点名 [`humanizer`](skills/humanizer/SKILL.md)。
 
 不知道从哪开始时，点名 [`agent-toolbox-help`](skills/agent-toolbox-help/SKILL.md)。
@@ -43,7 +43,7 @@
 | 文风 | `humanizer` |
 | 原则 | 24 个 `principle-*` 技能 |
 
-原则技能默认不自动上场。总入口或当前步骤点名后，再读对应全文。
+原则技能默认不自动上场。使用范围写在总入口里。当前步骤碰到某条范围后，再读对应全文。
 
 ## 许可
 
