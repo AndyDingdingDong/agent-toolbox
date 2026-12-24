@@ -11,7 +11,7 @@ disable-model-invocation: true
 ## 先说明这三件事
 
 1. 总入口是 `using-agent-toolbox`。非琐碎任务先按生命周期决策树选技能。
-2. 需求不清时走 `clarify-then-build`。它会分轮提问、记下术语和设计、复述单独写在回复正文里，再等确认。
+2. 需求不清时走 `clarify-then-build`。它会分轮提问、记下术语和设计、复述写在回复正文里，再等用户手动回复确认。
 3. 原则技能默认不自动上场。`using-agent-toolbox` 列出了 24 条原则各自的使用范围。某一步碰到其中一条时，再读对应的 `principle-*` 全文。
 4. 完成需求、修完 bug、改完代码并验证后，评估 `compound`。会话里出现反复摩擦、绕路或纠正时，评估 `retro`。
 
