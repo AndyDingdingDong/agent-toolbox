@@ -1,6 +1,6 @@
 ---
 name: using-agent-toolbox
-description: 按开发生命周期选择工具箱里的技能，并在对应步骤读取开发原则。会话开始、或需要判断当前工作该走哪条流程时使用。这是本工具箱的总入口。完成需求、修完 bug、改完代码并验证后，评估 compound；会话里出现反复摩擦、绕路或纠正时，评估 retro。
+description: 按开发生命周期选择工具箱里的技能，并在对应步骤读取开发原则。会话开始、或需要判断当前工作该走哪条流程时使用。这是本工具箱的总入口。完成需求、修完 bug、改完代码并验证后，评估 continual-learn；会话里出现反复摩擦、绕路或纠正时，也评估 continual-learn。
 ---
 
 # 使用 agent-toolbox
@@ -40,8 +40,7 @@ description: 按开发生命周期选择工具箱里的技能，并在对应步�
  ├── 写文档或 ADR？ → documentation-and-adrs
  ├── 加日志、指标、追踪、告警？ → observability-and-instrumentation
  ├── 部署上线，需要回退（rollback）或分批放量？ → shipping-and-launch
- ├── 完成需求、修完 bug、改完代码，并且结果已经验证？ → compound
- └── 会话里反复摩擦、绕路或纠正，或用户要回顾会话？ → retro
+ └── 完成需求、修完 bug、改完代码并验证后，或会话里出现反复摩擦、绕路或纠正，或用户要持续学习？ → continual-learn
 ```
 
 拿不准、任务非琐碎、又还没有规格时，先走 `clarify-then-build`；意图确认后再写规格。
@@ -106,15 +105,15 @@ description: 按开发生命周期选择工具箱里的技能，并在对应步�
 
 ## 完整功能的常见顺序
 
-`clarify-then-build` → `idea-refine`（需要时）→ `spec-driven-development` → `planning-and-task-breakdown` → `architect`（需要时）→ `incremental-implementation` → `test-driven-development` → `code-review-and-quality` → `git-workflow-and-versioning` → `shipping-and-launch` → `compound`
+`clarify-then-build` → `idea-refine`（需要时）→ `spec-driven-development` → `planning-and-task-breakdown` → `architect`（需要时）→ `incremental-implementation` → `test-driven-development` → `code-review-and-quality` → `git-workflow-and-versioning` → `shipping-and-launch` → `continual-learn`
 
-修一个 bug 通常只需要：`debugging-and-error-recovery` → `test-driven-development` → `code-review-and-quality` → `compound`。
+修一个 bug 通常只需要：`debugging-and-error-recovery` → `test-driven-development` → `code-review-and-quality` → `continual-learn`。
 
 ## 闭环
 
-生命周期工作完成并验证后，评估 `compound`。它只在这次纠正了错误认识、并且教训下次还会用到时才写。普通问答、按原计划顺利完成的改动，不写。
+生命周期工作完成并验证后，评估 `continual-learn`。它只在这次纠正了错误认识、并且教训下次还会用到时才写。普通问答、按原计划顺利完成的改动，不写。
 
-会话里出现反复摩擦、绕路或纠正时，评估 `retro`。它默认回顾当前对话；用户指定范围时，再读本机上这个仓库相关的历史会话。`retro` 改的是环境：指令、文档、检查、小脚本。产品代码仍走上面的生命周期技能。
+会话里出现反复摩擦、绕路或纠正时，也评估 `continual-learn`。它默认回顾当前对话；用户指定范围时，再读本机上这个仓库相关的历史会话。能检查的教训先写成检查；产品代码仍走上面的生命周期技能。
 
 下次做规格或计划时，先读已有落点和 `docs/solutions/`。
 

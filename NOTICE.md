@@ -9,5 +9,7 @@
 - [AndyDingdingDong/clarify-then-build](https://github.com/AndyDingdingDong/clarify-then-build)。访谈、记术语和设计、复述确认，沿用本仓库作者自己的技能。
 - [AndyDingdingDong/humanizer](https://github.com/AndyDingdingDong/humanizer)。去 AI 味的全局规则和点名改稿，沿用本仓库作者自己的技能。humanizer 自身的参考来源见 `skills/humanizer/NOTICE.md`。
 - [EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin)，作者 Kieran Klaassen、Trevin Chow，MIT。参考把已验证工作的教训写进最便宜落点，以及回顾会话、改掉环境摩擦的做法。没有收录它的原文。
+- [cursor/plugins 中的 continual-learning](https://github.com/cursor/plugins/tree/main/continual-learning)，作者 Eric Zakariasson，MIT。参考按增量读取会话记录、只留下稳定偏好和仓库事实的做法。没有收录它的原文。
+- [cursor/plugins 中的 pstack no-prose](https://github.com/cursor/plugins/tree/main/pstack/skills/no-prose)，作者 Lauren Tan，MIT。参考先把能执行的规则变成检查、再删掉对应文字的做法。没有收录它的原文。
 
 本仓库使用 MIT 许可证。上面这些来源项目各自保留其原有版权和许可证。

@@ -12,7 +12,7 @@
 2. 需求不清时走 [`clarify-then-build`](skills/clarify-then-build/SKILL.md)：分轮提问、记下术语和设计、复述写在回复正文里，再等用户手动回复确认。
 3. 任务技能按生命周期推进：想法、规格、计划、实现、测试、调试、审查、上线。
 4. [`using-agent-toolbox`](skills/using-agent-toolbox/SKILL.md) 列出 24 条原则各自的使用范围。某一步碰到其中一条时，再读对应的 `principle-*` 技能。
-5. 完成需求、修完 bug、改完代码并验证后，评估 [`compound`](skills/compound/SKILL.md)。会话里出现反复摩擦、绕路或纠正时，评估 [`retro`](skills/retro/SKILL.md)。
+5. 完成需求、修完 bug、改完代码并验证后，评估 [`continual-learn`](skills/continual-learn/SKILL.md)。会话里出现反复摩擦、绕路或纠正时，也评估它。
 6. 写回复和改代码时，遵守工具箱提供的 humanizer 全局规则。整理已有稿件时，再点名 [`humanizer`](skills/humanizer/SKILL.md)。
 
 不知道从哪开始时，点名 [`agent-toolbox-help`](skills/agent-toolbox-help/SKILL.md)。
@@ -23,6 +23,18 @@
 
 ```text
 ~/.agents/skills/<skill-name>/
+```
+
+自动学习 hook：
+
+```text
+~/.agents/hooks/continual-learn-stop.py
+```
+
+在用户级 `~/.cursor/hooks.json` 的 `stop` 事件里调用：
+
+```text
+python ~/.agents/hooks/continual-learn-stop.py
 ```
 
 全局规则：
@@ -41,7 +53,7 @@
 | 验证 | `test-driven-development`、`browser-testing-with-devtools`、`debugging-and-error-recovery`、`hillclimb` |
 | 审查 | `code-review-and-quality`、`code-simplification`、`security-and-hardening`、`performance-optimization`、`accessibility-engineering` |
 | 交付 | `git-workflow-and-versioning`、`ci-cd-and-automation`、`babysit`、`deprecation-and-migration`、`documentation-and-adrs`、`observability-and-instrumentation`、`shipping-and-launch` |
-| 闭环 | `compound`、`retro` |
+| 闭环 | `continual-learn` |
 | 文风 | `humanizer` |
 | 原则 | 24 个 `principle-*` 技能 |
 
